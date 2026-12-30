@@ -2,6 +2,7 @@ User-agent: *
 Allow: /
 Sitemap: https://chesselot.com/sitemap.xml
 Sitemap: https://chesselot.com/es/sitemap.xml
+Sitemap: https://chesselot.com/latam/sitemap.xml
 Sitemap: https://chesselot.com/zh/sitemap.xml
 Sitemap: https://chesselot.com/yue/sitemap.xml
 Sitemap: https://chesselot.com/fr/sitemap.xml
