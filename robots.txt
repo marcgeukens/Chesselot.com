@@ -8,3 +8,4 @@ Sitemap: https://chesselot.com/fr/sitemap.xml
 Sitemap: https://chesselot.com/de/sitemap.xml
 Sitemap: https://chesselot.com/pt/sitemap.xml
 Sitemap: https://chesselot.com/tr/sitemap.xml
+Sitemap: https://chesselot.com/ar/sitemap.xml
