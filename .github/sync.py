@@ -4,11 +4,11 @@ Gebruik: python3 .github/sync.py <map van Schaakacademie.be>   (draait elk uur v
 Pas hier niets met de hand aan: wijzigingen horen in Schaakacademie.be, anders zijn ze na de volgende keer weg."""
 import shutil,sys,pathlib
 SRC=pathlib.Path(sys.argv[1]);OUT=pathlib.Path(__file__).resolve().parent.parent
-DOMEIN='chesselot.com';MAPPEN={'en':'','es':'es'}  # bronmap -> doelmap
-ADRES={'https://schaakacademie.be/en/':'https://chesselot.com/','https://schaakacademie.be/es/':'https://chesselot.com/es/','https://schaakacademie.be/hi/':'https://chessmahal.com/'}
+DOMEIN='chesselot.com';MAPPEN={'en':'','es':'es','zh':'zh','yue':'yue'}  # bronmap -> doelmap
+ADRES={'https://schaakacademie.be/en/':'https://chesselot.com/','https://schaakacademie.be/es/':'https://chesselot.com/es/','https://schaakacademie.be/zh/':'https://chesselot.com/zh/','https://schaakacademie.be/yue/':'https://chesselot.com/yue/','https://schaakacademie.be/hi/':'https://chessmahal.com/'}
 HOUDEN={'.git','.github','README.md','LICENSE'}
-for b in MAPPEN:
-    if not (SRC/b/'index.html').exists():sys.exit('Bron onvolledig: '+b)
+if not (SRC/next(iter(MAPPEN))/'index.html').exists():sys.exit('Bron onvolledig')
+MAPPEN={b:d for b,d in MAPPEN.items() if (SRC/b/'index.html').exists()}
 for x in OUT.iterdir():
     if x.name in HOUDEN:continue
     shutil.rmtree(x) if x.is_dir() else x.unlink()
