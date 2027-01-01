@@ -11,3 +11,4 @@ Sitemap: https://chesselot.com/pt/sitemap.xml
 Sitemap: https://chesselot.com/tr/sitemap.xml
 Sitemap: https://chesselot.com/sw/sitemap.xml
 Sitemap: https://chesselot.com/ar/sitemap.xml
+Sitemap: https://chesselot.com/nl/sitemap.xml
