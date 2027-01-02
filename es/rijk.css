@@ -362,3 +362,4 @@ body:is([data-scherm=opdrachten],[data-scherm=mysterie],[data-scherm=bord],[data
 @media(max-width:820px) and (orientation:portrait){#rk:has(.sp-land){padding:6px 12px 8px}}
 /* ontdekken is de bedoeling: geen knop die je naar de spelletjes brengt, wel een dobbelsteen boven wie er een heeft */
 #hudSpeel{display:none!important}
+.ld-eind{position:absolute;left:10px;top:10px;min-height:42px;padding:6px 14px;border:1.5px solid #ffd25a;border-radius:21px;background:#0e1a15d9;color:#ffe3a6;font:700 15px/1.2 inherit;font-family:inherit;cursor:pointer}[dir=rtl] .ld-eind{direction:rtl}
